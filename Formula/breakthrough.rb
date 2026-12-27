@@ -5,13 +5,13 @@
 class Breakthrough < Formula
   desc "POSIX-friendly, window/menu-based TUI file manager for the terminal, inspired by the Windows 3.11 UX."
   homepage "https://github.com/jagottsicher/breakthrough"
-  version "0.107.0"
+  version "0.107.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.0/breakthrough_0.107.0_darwin_amd64.tar.gz"
-      sha256 "b246619ffc95ad73ec1f3e767e1271ced0b604aafb24714e45ec43dbb84b6cd4"
+      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.1/breakthrough_0.107.1_darwin_amd64.tar.gz"
+      sha256 "9962168e2ac2ad0dc428ed435e4fadb93ed68ecdfcc97bc8a26188b3ba56497a"
 
       define_method(:install) do
         bin.install "breakthrough"
@@ -21,8 +21,8 @@ class Breakthrough < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.0/breakthrough_0.107.0_darwin_arm64.tar.gz"
-      sha256 "efa87fc62ae31fe037e67b15fb16c56a9fc0c3f41d1ba7a5fb5aa0c5ed8f2bd4"
+      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.1/breakthrough_0.107.1_darwin_arm64.tar.gz"
+      sha256 "9b16a540dcd3967b9c3cc5598a4c298c6d4264cf06b0154632394cf540b129bc"
 
       define_method(:install) do
         bin.install "breakthrough"
@@ -35,8 +35,8 @@ class Breakthrough < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.0/breakthrough_0.107.0_linux_amd64.tar.gz"
-      sha256 "8e60a7ae1591675a10e1371446857430e89dfcc538a002c2eb6cb97161f3c717"
+      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.1/breakthrough_0.107.1_linux_amd64.tar.gz"
+      sha256 "0214f7d17d3fd0225f7364fc2ce0f786576aa4dfff40a884f710bddde1996358"
       define_method(:install) do
         bin.install "breakthrough"
         bin.install_symlink bin/"breakthrough" => "brk"
@@ -45,8 +45,8 @@ class Breakthrough < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.0/breakthrough_0.107.0_linux_armv6.tar.gz"
-      sha256 "9bc52ce850772cd3ca692fb644b9673ceb141b15035b586147a4f06b25a91acb"
+      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.1/breakthrough_0.107.1_linux_armv6.tar.gz"
+      sha256 "ad0b229c986c75ac0cb296736ed844d684f2e35df113307f94de0ee8c187e697"
       define_method(:install) do
         bin.install "breakthrough"
         bin.install_symlink bin/"breakthrough" => "brk"
@@ -55,8 +55,8 @@ class Breakthrough < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.0/breakthrough_0.107.0_linux_arm64.tar.gz"
-      sha256 "823de0c414806e123d5dbf6821df2f194fc6ac0077d56e561199d7a9d774c5ec"
+      url "https://github.com/jagottsicher/breakthrough/releases/download/v0.107.1/breakthrough_0.107.1_linux_arm64.tar.gz"
+      sha256 "ec84435d9d152b42dae0cc1f003dd0aeb6c0a474f941cd9dd3d8f80ee41d083d"
       define_method(:install) do
         bin.install "breakthrough"
         bin.install_symlink bin/"breakthrough" => "brk"
